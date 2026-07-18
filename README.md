@@ -23,7 +23,7 @@ The dataset is a real survey of data professionals (collected by Alex The Analys
 Power BI (Power Query, DAX, Data Modelling)
 
 ## File
-- `Power BI - Final Project.pbix` — the full dashboard file (open in Power BI Desktop)
+- [Power BI - Final Project.pbix](Power%20BI%20-%20Final%20Project.pbix)` — the full dashboard file (open in Power BI Desktop)
 
 ---
 *Project completed as part of [Alex The Analyst's Power BI course](https://www.youtube.com/@AlexTheAnalyst). Dataset sourced from his Data Professional Survey.*
